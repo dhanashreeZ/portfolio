@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Dhanashree Zope - Senior System Engineer at Infosys | AWS & GenAI Certified | Cloud & DevOps Specialist | 4+ Years Experience">
+  <meta name="keywords" content="Dhanashree Zope, Software Engineer, Cloud, AWS, Azure, DevOps, Infosys, Node.js, Java, Portfolio">
+  <meta name="author" content="Dhanashree Zope">
+  <meta property="og:title" content="Dhanashree Zope | Software Engineer Portfolio">
+  <meta property="og:description" content="Senior System Engineer at Infosys. AWS & Generative AI certified. Building scalable cloud solutions.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Dhanashree Zope | Senior System Engineer · Cloud & DevOps</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-mesh"></div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="main-header glass-card">
+    <div class="logo">
+      <span class="logo-text">DZ<span class="logo-dot">.</span></span>
+    </div>
+    
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#hero" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#certifications" class="nav-link">Certifications</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    
+    <div class="nav-actions">
+      <button id="theme-toggle" class="btn btn-icon" aria-label="Switch theme" title="Toggle theme">🌓</button>
+      <button id="recruiter-mode-btn" class="btn btn-accent">👁️ Recruiter Mode</button>
+    </div>
+  </header>
+
+  <!-- ========== MOBILE MENU ========== -->
+  <div id="mobile-menu" class="mobile-menu glass-card">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge reveal">
+              <span class="pulse-dot"></span>
+              Senior System Engineer at Infosys
+            </div>
+            
+            <h1 class="hero-title reveal">
+              Building Scalable <span class="gradient-text">Cloud Solutions</span>, Automating Delivery Pipelines.
+            </h1>
+            
+            <p class="hero-subtitle reveal">Software Engineer | Cloud Enthusiast | DevOps Practitioner | Future IT Leader</p>
+            <p class="hero-location reveal">📍 Pune, Maharashtra, India</p>
+            
+            <div class="hero-stats reveal">
+              <div class="stat-item">
+                <span class="stat-number">4+</span>
+                <span class="stat-label">Years Experience</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Projects Delivered</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">6</span>
+                <span class="stat-label">Certifications</span>
+              </div>
+            </div>
+            
+            <div class="hero-cta reveal">
+              <a href="#projects" class="btn btn-primary">🚀 View Projects</a>
+              <a href="https://drive.google.com/file/d/188_pqu4_DzW-KIiKP3tfZt2BOq3fuBFr/view?usp=sharing" 
+                 class="btn btn-secondary" 
+                 target="_blank" 
+                 rel="noopener noreferrer">
+                📄 View Resume
+              </a>
+              <a href="#contact" class="btn btn-secondary">💬 Contact Me</a>
+            </div>
+          </div>
+          
+          <div class="hero-visual reveal">
+            <div class="hero-profile glass-card">
+              <div class="profile-inner">
+                <!-- Profile Photo from Google Drive -->
+                <img src="https://drive.google.com/thumbnail?id=1Cr8RFUuddGoPq2M16qJliPkl8dPyLXfb&sz=w500"
+                     alt="Dhanashree Zope - Senior System Engineer at Infosys"
+                     class="profile-photo"
+                     onerror="this.style.display='none'; document.getElementById('fallback-initials').style.display='flex';">
+                <span id="fallback-initials" class="profile-initials" style="display:none;">DZ</span>
+              </div>
+            </div>
+            <div class="floating-badge badge-1 glass-card">☁️ AWS Certified</div>
+            <div class="floating-badge badge-2 glass-card">🤖 GenAI Expert</div>
+            <div class="floating-badge badge-3 glass-card">📊 MBA Candidate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2>Professional Journey</h2>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-content reveal">
+            <p class="highlight-text">
+              Results-driven <strong>Senior System Engineer at Infosys</strong> with 4+ years of experience in web application development, Agile project delivery, stakeholder communication, and cloud technologies.
+            </p>
+            <p>Strong foundation in JavaScript, HTML, CSS, REST APIs, AWS, Azure, and application lifecycle management. Experienced in coordinating cross-functional teams, gathering requirements, testing functionality, and delivering client-focused solutions.</p>
+            
+            <div class="about-journey">
+              <div class="journey-item">
+                <span class="journey-icon">🎓</span>
+                <div>
+                  <h4>MBA – IT Project Management (Pursuing)</h4>
+                  <p>Welingkar Institute of Management</p>
+                </div>
+              </div>
+              <div class="journey-item">
+                <span class="journey-icon">🎓</span>
+                <div>
+                  <h4>Bachelor of Engineering (Electrical)</h4>
+                  <p>Savitribai Phule Pune University</p>
+                </div>
+              </div>
+              <div class="journey-item">
+                <span class="journey-icon">💼</span>
+                <div>
+                  <h4>Senior System Engineer</h4>
+                  <p>Infosys Ltd. | August 2022 – Present</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="core-strengths">
+              <h3>Core Competencies</h3>
+              <div class="strength-tags">
+                <span class="tag">JavaScript (ES6)</span>
+                <span class="tag">Agile & Scrum</span>
+                <span class="tag">Stakeholder Communication</span>
+                <span class="tag">Requirement Analysis</span>
+                <span class="tag">Quality Assurance</span>
+                <span class="tag">UAT Testing</span>
+                <span class="tag">Defect Tracking</span>
+                <span class="tag">Technical Documentation</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reveal">
+            <div class="exp-card glass-card">
+              <div class="exp-card-header">
+                <span class="exp-company">Infosys</span>
+                <span class="exp-badge">Current</span>
+              </div>
+              <h3>Senior System Engineer</h3>
+              <p class="exp-duration">August 2022 – Present</p>
+              <ul class="exp-highlights">
+                <li>✅ Agile Delivery & Sprint Planning</li>
+                <li>✅ Cloud Development (AWS/Azure)</li>
+                <li>✅ CI/CD Pipeline Automation</li>
+                <li>✅ Cross-functional Team Coordination</li>
+                <li>✅ Stakeholder Management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS GALAXY ========== -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Technical Skills</span>
+          <h2>Interactive Skills Galaxy</h2>
+          <p>Hover over any skill to see experience details</p>
+        </div>
+        <div id="skills-galaxy" class="skills-galaxy"></div>
+        <div id="skill-tooltip" class="skill-tooltip glass-card"></div>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE TIMELINE ========== -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Career Journey</span>
+          <h2>Professional Experience</h2>
+        </div>
+        
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker current"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="company-badge">Infosys Ltd.</span>
+                  <h3>Senior System Engineer</h3>
+                </div>
+                <span class="timeline-date">August 2022 – Present</span>
+              </div>
+              <div class="timeline-body">
+                <div class="achievement-list">
+                  <div class="achievement-item">
+                    <span class="achievement-icon">🤝</span>
+                    <div>
+                      <h4>Stakeholder Collaboration</h4>
+                      <p>Collaborate with business stakeholders, developers, and QA teams to gather requirements and ensure successful project delivery</p>
+                    </div>
+                  </div>
+                  <div class="achievement-item">
+                    <span class="achievement-icon">💻</span>
+                    <div>
+                      <h4>Web Application Development</h4>
+                      <p>Develop and maintain scalable web-based applications using JavaScript, Node.js, HTML, CSS, REST APIs, AWS, and Azure technologies</p>
+                    </div>
+                  </div>
+                  <div class="achievement-item">
+                    <span class="achievement-icon">🔄</span>
+                    <div>
+                      <h4>Agile Process Management</h4>
+                      <p>Participate in Agile ceremonies including sprint planning, backlog refinement, daily standups, sprint reviews, and retrospectives</p>
+                    </div>
+                  </div>
+                  <div class="achievement-item">
+                    <span class="achievement-icon">✅</span>
+                    <div>
+                      <h4>Quality Assurance & Testing</h4>
+                      <p>Perform functional validation, defect analysis, issue resolution, and application testing throughout SDLC</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="key-achievements">
+                  <h4>🏆 Key Achievements</h4>
+                  <ul>
+                    <li>Successfully delivered multiple application releases while maintaining project timelines and quality objectives</li>
+                    <li>Improved deployment efficiency through Azure DevOps CI/CD implementation, reducing deployment efforts by 20%</li>
+                    <li>Recognized for strong communication, stakeholder management, and cross-functional collaboration skills</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="tech-used">
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Node.js</span>
+                <span class="tech-tag">AWS</span>
+                <span class="tech-tag">Azure</span>
+                <span class="tech-tag">REST APIs</span>
+                <span class="tech-tag">CI/CD</span>
+                <span class="tech-tag">Agile</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ANALYTICS DASHBOARD ========== -->
+    <section id="analytics">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">By the Numbers</span>
+          <h2>Resume Analytics</h2>
+        </div>
+        
+        <div class="analytics-grid">
+          <div class="analytic-card glass-card reveal">
+            <div class="analytic-icon">⏳</div>
+            <div class="analytic-value">
+              <span class="counter" data-target="4">0</span>
+              <span class="analytic-suffix">+</span>
+            </div>
+            <div class="analytic-label">Years Experience</div>
+          </div>
+          <div class="analytic-card glass-card reveal">
+            <div class="analytic-icon">🚀</div>
+            <div class="analytic-value">
+              <span class="counter" data-target="15">0</span>
+              <span class="analytic-suffix">+</span>
+            </div>
+            <div class="analytic-label">Projects Delivered</div>
+          </div>
+          <div class="analytic-card glass-card reveal">
+            <div class="analytic-icon">🏆</div>
+            <div class="analytic-value">
+              <span class="counter" data-target="6">0</span>
+            </div>
+            <div class="analytic-label">Certifications</div>
+          </div>
+          <div class="analytic-card glass-card reveal">
+            <div class="analytic-icon">💻</div>
+            <div class="analytic-value">
+              <span class="counter" data-target="12">0</span>
+              <span class="analytic-suffix">+</span>
+            </div>
+            <div class="analytic-label">Technologies</div>
+          </div>
+          <div class="analytic-card glass-card reveal">
+            <div class="analytic-icon">☁️</div>
+            <div class="analytic-value">
+              <span class="counter" data-target="2">0</span>
+            </div>
+            <div class="analytic-label">Cloud Platforms</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2>Certifications & Achievements</h2>
+        </div>
+        
+        <div class="cert-grid">
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">🤖</div>
+            <h3>Infosys Certified Generative AI Professional</h3>
+            <p>Intermediate Level</p>
+            <span class="cert-status verified">Verified</span>
+          </div>
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">☁️</div>
+            <h3>Infosys Certified AWS Solutions Architect</h3>
+            <p>Associate Level</p>
+            <span class="cert-status verified">Verified</span>
+          </div>
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">☕</div>
+            <h3>Infosys Certified Java Programmer</h3>
+            <p>Professional Certification</p>
+            <span class="cert-status verified">Verified</span>
+          </div>
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">🌱</div>
+            <h3>Infosys Certified Spring Boot Developer</h3>
+            <p>Professional Certification</p>
+            <span class="cert-status">Completed</span>
+          </div>
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">📡</div>
+            <h3>Infosys Certified IoT Professional</h3>
+            <p>Professional Certification</p>
+            <span class="cert-status">Completed</span>
+          </div>
+          <div class="cert-card glass-card reveal">
+            <div class="cert-icon">📊</div>
+            <h3>Infosys Certified Database & SQL Professional</h3>
+            <p>Professional Certification</p>
+            <span class="cert-status">Completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2>Featured Projects</h2>
+          <p>Click any project for detailed case study</p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal">
+      <div class="modal-content glass-card">
+        <span class="modal-close">&times;</span>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- ========== CLOUD ARCHITECTURE ========== -->
+    <section id="architecture">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Cloud Architecture</span>
+          <h2>AWS Cloud-Based Automobile Application</h2>
+          <p>Serverless Architecture Design</p>
+        </div>
+        
+        <div class="architecture-diagram glass-card reveal">
+          <div class="arch-flow">
+            <div class="arch-node">
+              <div class="arch-node-icon">👤</div>
+              <div class="arch-node-label">End User</div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">🌐</div>
+              <div class="arch-node-label">CloudFront CDN</div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">🔗</div>
+              <div class="arch-node-label">API Gateway</div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">λ</div>
+              <div class="arch-node-label">AWS Lambda</div>
+            </div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">
+              <div class="arch-node-icon">🗄️</div>
+              <div class="arch-node-label">DynamoDB</div>
+            </div>
+          </div>
+          <div class="arch-tech-stack">
+            <span>Terraform</span>
+            <span>CloudFormation</span>
+            <span>CI/CD Pipeline</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get in Touch</span>
+          <h2>Let's Work Together</h2>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-card glass-card reveal">
+            <h3>Contact Information</h3>
+            <div class="contact-item">
+              <span>📧</span>
+              <a href="mailto:dhanashree.zope01@gmail.com">dhanashree.zope01@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span>🔗</span>
+              <a href="https://linkedin.com/in/dhanashree-zope-ba2727218" target="_blank">LinkedIn Profile</a>
+            </div>
+            <div class="contact-item">
+              <span>📍</span>
+              <span>Pune, Maharashtra, India</span>
+            </div>
+          </div>
+          
+          <form id="contact-form" class="contact-form glass-card reveal">
+            <div class="form-group">
+              <label for="name">Name *</label>
+              <input type="text" id="name" name="name" required placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Job opportunity, project collaboration...">
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project or opportunity..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">✉️ Send Message</button>
+            <div id="form-feedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="logo-text">DZ<span class="logo-dot">.</span></span>
+          <p>Building tomorrow's solutions today</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/dhanashree-zope-ba2727218" target="_blank" aria-label="LinkedIn">🔗</a>
+          <a href="mailto:dhanashree.zope01@gmail.com" aria-label="Email">📧</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Dhanashree Zope. All rights reserved.</p>
+        <button id="back-to-top" class="btn btn-secondary" style="padding:0.5rem 1rem;">↑ Back to Top</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== AI CHAT WIDGET ========== -->
+  <div id="ai-chat-widget" class="ai-chat glass-card">
+    <div class="chat-header">
+      <span>🤖 AI Assistant</span>
+      <button id="close-chat" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chat-messages" class="chat-messages">
+      <div class="message bot-message">
+        Hi! I'm Dhanashree's AI assistant. Ask me about her experience, skills, projects, or certifications!
+      </div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Ask me anything..." aria-label="Chat input">
+      <button id="send-chat" class="btn btn-primary" style="padding:0.5rem 0.8rem;">➤</button>
+    </div>
+  </div>
+  <button id="open-chat" class="btn btn-primary chat-toggle">💬 Chat with AI</button>
+
+  <!-- ========== RECRUITER MODAL ========== -->
+  <div id="recruiter-modal" class="modal">
+    <div class="modal-content glass-card" style="max-width:500px;">
+      <span class="modal-close" id="close-recruiter">&times;</span>
+      <h2>Recruiter Quick View</h2>
+      <div class="recruiter-stats">
+        <div class="recruiter-stat">
+          <span>Current Role</span>
+          <strong>Senior System Engineer at Infosys</strong>
+        </div>
+        <div class="recruiter-stat">
+          <span>Experience</span>
+          <strong>4+ Years</strong>
+        </div>
+        <div class="recruiter-stat">
+          <span>Certifications</span>
+          <strong>AWS Solutions Architect, GenAI, Java, Spring Boot</strong>
+        </div>
+        <div class="recruiter-stat">
+          <span>Key Skills</span>
+          <strong>JavaScript, Node.js, AWS, Azure, CI/CD, Agile</strong>
+        </div>
+        <div class="recruiter-stat">
+          <span>Education</span>
+          <strong>MBA in IT Project Management (Pursuing)</strong>
+        </div>
+        <div class="recruiter-stat">
+          <span>Location</span>
+          <strong>Pune, Maharashtra, India</strong>
+        </div>
+      </div>
+      <div class="recruiter-actions">
+        <a href="https://drive.google.com/file/d/188_pqu4_DzW-KIiKP3tfZt2BOq3fuBFr/view?usp=sharing" 
+           class="btn btn-primary" 
+           target="_blank" 
+           rel="noopener noreferrer">
+          📄 View Resume
+        </a>
+        <a href="mailto:dhanashree.zope01@gmail.com" class="btn btn-secondary">📧 Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
